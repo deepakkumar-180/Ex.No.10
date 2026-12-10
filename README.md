@@ -59,7 +59,8 @@ content generation scenarios:
 <h4>Refined Content:</h4>
 <p>Artificial Intelligence plays an important role in modern healthcare. It helps doctors detect diseases, analyze medical images and monitor patients.</p>
 <h4>Applications:</h4>
-<p>- Disease prediction and diagnosis.
+<p>
+- Disease prediction and diagnosis.
   
 - AI-powered robotic surgery.
   
@@ -77,11 +78,12 @@ content generation scenarios:
 - Reduced workload for doctors.
   
 - Better patient monitoring.
-- 
+
 </p>
 
 <h4>Challenges:</h4>
-<p>- Data privacy issues.
+<p>
+- Data privacy issues.
 
 - High implementation costs.
 
