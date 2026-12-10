@@ -49,6 +49,78 @@ content generation scenarios:
 11.	How to Build an E-commerce Website
 12.	Social Issue Awareness Campaign
 13.	Artificial Intelligence Impact on Healthcare
+# Test Case 1: Article on Artificial Intelligence in Healthcare
+<h4>1. Basic Prompt:</h4>
+<p>Write an article about the impact of Artificial Intelligence in healthcare.</p>
+<h4>First Draft:</h4>
+<p>Artificial Intelligence is transforming healthcare by helping doctors diagnose diseases, analyze medical reports and provide better treatments. AI-powered robots and monitoring systems improve patient care and reduce human errors.Artificial Intelligence is transforming healthcare by helping doctors diagnose diseases, analyze medical reports and provide better treatments. AI-powered robots and monitoring systems improve patient care and reduce human errors.</p>
+<h4>2. Refined Prompt (Query Decomposition + Answer Engineering):</h4>
+<p>Write an article on AI in healthcare. Divide it into introduction, applications, benefits, challenges and conclusion. Explain each section with suitable examples.</p>
+<h4>Refined Content:</h4>
+<p>Artificial Intelligence plays an important role in modern healthcare. It helps doctors detect diseases, analyze medical images and monitor patients.</p>
+<h4>Applications:</h4>
+<p>- Disease prediction and diagnosis.
+  
+- AI-powered robotic surgery.
+  
+- Patient health monitoring.
+  
+- Medical image analysis.</p>
+
+<h4>Benefits:</h4>
+
+<p>
+- Faster disease detection.
+
+- Improved treatment accuracy.
+  
+- Reduced workload for doctors.
+  
+- Better patient monitoring.
+- 
+</p>
+
+<h4>Challenges:</h4>
+<p>- Data privacy issues.
+
+- High implementation costs.
+
+- Risk of incorrect predictions.</p>
+<h4>Conclusion:</h4>
+<p>AI improves healthcare services by supporting doctors and providing faster and more accurate medical assistance.</p>
+<h4>3. Advanced Prompt (Fact Checklist + Semantic Filtering):</h4>
+<p>Rewrite the article using simple academic English. Maintain a formal tone, avoid exaggerated claims and include only medically reasonable information.</p>
+<h4>Final Version:</h4>
+<p>Artificial Intelligence is becoming an important technology in healthcare. It supports doctors in diagnosing diseases, analyzing medical images and monitoring patients. Machine learning helps identify patterns in medical data, while AI-powered systems assist in treatment planning. These technologies improve efficiency and support better healthcare decisions. However, data privacy, security and accuracy remain important challenges. AI should support healthcare professionals rather than completely replace them.</p>
+
+# Test Case 2: Research Article on Artificial Intelligence in Education
+<h4>1. Basic Prompt:</h4>
+<p>Write an article about the use of Artificial Intelligence in education</p>
+<h4>First Draft:</h4>
+<p>Artificial Intelligence is changing education by providing personalized learning, automated assessments and intelligent tutoring systems. It helps students learn more effectively and supports teachers in their work.</p>
+<h4>2. Refined Prompt (Decision Making + Query Decomposition):</h4>
+<p>Write an educational article about AI in education. Choose the most important applications and explain them under separate headings with examples.</p>
+<h4>Refined Content:</h4>
+<p>1. Personalized Learning: AI provides learning materials based on individual student performance.
+
+2. Automated Assessment: AI helps teachers evaluate assignments and quizzes quickly.
+
+3. Intelligent Tutoring: AI chatbots answer students' questions and explain difficult concepts.
+
+4. Learning Analytics: AI analyzes student performance and identifies learning difficulties.</p>
+<h4>3. Advanced Prompt (Tail Generation + Semantic Filtering):</h4>
+<p>Extend the article by adding benefits, challenges and future developments. Use simple college-level English and maintain a formal academic tone.</p>
+
+<h4>Final Version:</h4>
+<p>
+  Artificial Intelligence is transforming modern education through personalized learning and intelligent teaching tools. AI-powered platforms analyze students' learning abilities and recommend suitable study materials. Chatbots provide instant explanations, while automated assessment systems help teachers evaluate student performance.
+
+AI reduces teachers' workload and makes learning more interactive. However, excessive dependence on AI, incorrect information and student data privacy are major challenges. In the future, AI can support more flexible and personalized learning environments.
+</p>
+
+<img width="681" height="266" alt="image" src="https://github.com/user-attachments/assets/51b1350f-f893-4a87-b853-2154a9f9ee8e" />
+
+
 ## Instructions:
 1.	Select a Topic: Choose a topic (e.g., market trends, climate change, sci-fi story) that interests you.
 2.	Use Basic Prompts: Start by crafting simple, general prompts to generate initial content.
@@ -63,4 +135,8 @@ content generation scenarios:
 4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
 
 ## Conclusion:
-By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
+By applying various prompting techniques, you can generate high-quality content for a wide range of 
+# Result:
+Successfully generated AI-related articles using ChatGPT by applying different prompt engineering techniques. The refined prompts produced more structured, informative and relevant content than the basic prompts.
+
+use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
